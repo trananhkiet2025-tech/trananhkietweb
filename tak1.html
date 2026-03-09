@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Trần Anh Kiệt</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --text-color: #333;
+            --bg-light: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .cv-container {
+            width: 850px;
+            background: var(--white);
+            display: grid;
+            grid-template-columns: 35% 65%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Sidebar phía bên trái */
+        .sidebar {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 40px 30px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid var(--secondary-color);
+            margin: 0 auto 20px;
+            display: block;
+            background: #ddd; /* Chỗ để bạn chèn ảnh */
+            object-fit: cover;
+        }
+
+        .sidebar h2 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-info p {
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info i {
+            width: 25px;
+            color: var(--secondary-color);
+        }
+
+        .skill-item {
+            margin-bottom: 15px;
+        }
+
+        .skill-name {
+            font-size: 0.85rem;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .skill-bar {
+            background: rgba(255,255,255,0.2);
+            height: 8px;
+            border-radius: 5px;
+        }
+
+        .skill-per {
+            background: var(--secondary-color);
+            height: 100%;
+            border-radius: 5px;
+        }
+
+        /* Phần nội dung chính bên phải */
+        .main-content {
+            padding: 40px;
+            color: var(--text-color);
+        }
+
+        .header-title {
+            margin-bottom: 40px;
+        }
+
+        .header-title h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .header-title h3 {
+            color: var(--secondary-color);
+            font-weight: 400;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .section-title i {
+            margin-right: 10px;
+            color: var(--secondary-color);
+        }
+
+        .content-box {
+            border-left: 2px solid #eee;
+            padding-left: 20px;
+            margin-left: 10px;
+        }
+
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item h4 {
+            font-size: 1.1rem;
+            color: #2c3e50;
+        }
+
+        .item .sub-meta {
+            font-style: italic;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-bottom: 5px;
+        }
+
+        .interest-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background: #ecf0f1;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--primary-color);
+        }
+
+        @media print {
+            body { padding: 0; background: none; }
+            .cv-container { box-shadow: none; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <div class="sidebar">
+            <div class="profile-section">
+                <img src="tak.jpg" alt="TAK" class="profile-img">
+            </div>
+
+            <h2>Liên hệ</h2>
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> 0325 014 326</p>
+                <p><i class="fas fa-envelope"></i> anhtik88@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Nghệ An, Việt Nam</p>
+                <p><i class="fas fa-university"></i> Lớp DST-25</p>
+            </div>
+
+            <h2>Kỹ năng chuyên môn</h2>
+            <div class="skill-item">
+                <span class="skill-name">Lập trình Python</span>
+                <div class="skill-bar"><div class="skill-per" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-name">Canva / GIMP / Inkscape</span>
+                <div class="skill-bar"><div class="skill-per" style="width: 80%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-name">MS Office (Word/Excel)</span>
+                <div class="skill-bar"><div class="skill-per" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-name">Tiếng Anh giao tiếp</span>
+                <div class="skill-bar"><div class="skill-per" style="width: 70%;"></div></div>
+            </div>
+
+            <h2>Kỹ năng mềm</h2>
+            <div class="skill-item">
+                <span class="skill-name">Làm việc nhóm</span>
+                <div class="skill-bar"><div class="skill-per" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-name">Giải quyết vấn đề</span>
+                <div class="skill-bar"><div class="skill-per" style="width: 85%;"></div></div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="header-title">
+                <h1>Trần Anh Kiệt</h1>
+                <h3>Sư phạm Tin học</h3>
+            </div>
+
+            <div class="section">
+                <div class="section-title"><i class="fas fa-bullseye"></i> Mục tiêu nghề nghiệp</div>
+                <div class="content-box">
+                    <p>Học sinh đam mê lập trình Python và thiết kế đồ họa, mong muốn tìm kiếm cơ hội thực tập tại môi trường chuyên nghiệp để áp dụng kiến thức thuật toán và tư duy thẩm mĩ vào các dự án thực tế, đóng góp giá trị cho cộng đồng công nghệ.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title"><i class="fas fa-graduation-cap"></i> Học vấn</div>
+                <div class="content-box">
+                    <div class="item">
+                        <h4>Đại học Phạm Văn Đồng</h4>
+                        <p class="sub-meta">Chuyên ngành: Sư phạm Tin học | Lớp DST-25</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title"><i class="fas fa-briefcase"></i> Dự án cá nhân</div>
+                <div class="content-box">
+                    <div class="item">
+                        <h4>Thiết kế Logo Túi Tote - Chủ đề Nghệ An</h4>
+                        <p class="sub-meta">Vai trò: Designer chính</p>
+                        <p>Sử dụng các công cụ đồ họa (Canva, GIMP) để tạo ra sản phẩm mang đậm nét văn hóa quê hương, đảm bảo tính thẩm mĩ cao và đạt chuẩn in ấn 300 DPI.</p>
+                    </div>
+                    <div class="item">
+                        <h4>Dự án Thuật toán Python</h4>
+                        <p class="sub-meta">Lập trình viên</p>
+                        <p>Triển khai các bài toán tính toán thực tế như giải phương trình, tính cước phí dịch vụ, tối ưu hóa logic xử lý dữ liệu.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title"><i class="fas fa-heart"></i> Sở thích & Sở trường</div>
+                <div class="content-box">
+                    <div class="interest-tags">
+                        <span class="tag">Cầu lông</span>
+                        <span class="tag">Bóng chuyền</span>
+                        <span class="tag">Nghe nhạc</span>
+                        <span class="tag">Công nghệ AI</span>
+                        <span class="tag">Khám phá ứng dụng mới</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
